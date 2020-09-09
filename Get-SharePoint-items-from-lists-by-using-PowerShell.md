@@ -1,5 +1,5 @@
 
-This post can be found on my Medium (https://medium.com/@guilherme_matheus12) and describes how to get SharePoint items from any lists by using PowerShell.
+This post can be found on my Medium (https://medium.com/@guimatheus92) and describes how to get SharePoint items from any lists by using PowerShell.
 
 In some BI architectures, where the user wants to store the data in spreadsheets or somewhere that is not stored within a database, we can usually offer the option of storing that data within a list in SharePoint.
 
