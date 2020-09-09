@@ -1,4 +1,3 @@
-# **_Get SharePoint items from lists by using PowerShell_**
 
 This post can be found on my Medium (https://medium.com/@guilherme_matheus12) and describes how to get SharePoint items from any lists by using PowerShell.
 
